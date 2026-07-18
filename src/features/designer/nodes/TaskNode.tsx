@@ -9,8 +9,8 @@ interface TaskNodeProps {
 
 export function TaskNode({ data, selected }: TaskNodeProps) {
   return (
-    <div className={`react-flow__node ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-task)' }}>
-      <Handle type="target" position={Position.Top} className="react-flow__handle" style={{ borderColor: 'var(--color-node-task)' }} />
+    <div className={`node-card ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-task)' }}>
+      <Handle type="target" position={Position.Top} style={{ borderColor: 'var(--color-node-task)' }} />
       <div className="flex-col">
         <div className="flex items-center gap-2 p-4" style={{ backgroundColor: 'var(--color-node-task-bg)', borderBottom: '1px solid var(--color-border)' }}>
           <ClipboardList size={20} color="var(--color-node-task)" />
@@ -35,7 +35,7 @@ export function TaskNode({ data, selected }: TaskNodeProps) {
           )}
         </div>
       </div>
-      <Handle type="source" position={Position.Bottom} className="react-flow__handle" style={{ borderColor: 'var(--color-node-task)' }} />
+      <Handle type="source" position={Position.Bottom} style={{ borderColor: 'var(--color-node-task)' }} />
     </div>
   );
 }

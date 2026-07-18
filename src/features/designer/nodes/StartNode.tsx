@@ -9,7 +9,7 @@ interface StartNodeProps {
 
 export function StartNode({ data, selected }: StartNodeProps) {
   return (
-    <div className={`react-flow__node ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-start)', backgroundColor: 'var(--color-node-start-bg)' }}>
+    <div className={`node-card ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-start)', backgroundColor: 'var(--color-node-start-bg)' }}>
       <div className="flex items-center gap-2 p-4" style={{ color: 'var(--color-node-start)' }}>
         <Play size={20} fill="currentColor" />
         <div>
@@ -20,7 +20,6 @@ export function StartNode({ data, selected }: StartNodeProps) {
       <Handle
         type="source"
         position={Position.Bottom}
-        className="react-flow__handle"
         style={{ borderColor: 'var(--color-node-start)' }}
       />
     </div>

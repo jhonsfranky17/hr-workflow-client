@@ -9,8 +9,8 @@ interface EndNodeProps {
 
 export function EndNode({ data, selected }: EndNodeProps) {
   return (
-    <div className={`react-flow__node ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-end)', backgroundColor: 'var(--color-node-end-bg)' }}>
-      <Handle type="target" position={Position.Top} className="react-flow__handle" style={{ borderColor: 'var(--color-node-end)' }} />
+    <div className={`node-card ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-end)', backgroundColor: 'var(--color-node-end-bg)' }}>
+      <Handle type="target" position={Position.Top} style={{ borderColor: 'var(--color-node-end)' }} />
       <div className="flex items-center gap-2 p-4" style={{ color: 'var(--color-node-end)' }}>
         <Flag size={20} fill="currentColor" />
         <div>

@@ -9,8 +9,8 @@ interface AutomatedNodeProps {
 
 export function AutomatedNode({ data, selected }: AutomatedNodeProps) {
   return (
-    <div className={`react-flow__node ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-automated)' }}>
-      <Handle type="target" position={Position.Top} className="react-flow__handle" style={{ borderColor: 'var(--color-node-automated)' }} />
+    <div className={`node-card ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-automated)' }}>
+      <Handle type="target" position={Position.Top} style={{ borderColor: 'var(--color-node-automated)' }} />
       <div className="flex-col">
         <div className="flex items-center gap-2 p-4" style={{ backgroundColor: 'var(--color-node-automated-bg)', borderBottom: '1px solid var(--color-border)' }}>
           <Zap size={20} color="var(--color-node-automated)" />
@@ -34,7 +34,7 @@ export function AutomatedNode({ data, selected }: AutomatedNodeProps) {
           )}
         </div>
       </div>
-      <Handle type="source" position={Position.Bottom} className="react-flow__handle" style={{ borderColor: 'var(--color-node-automated)' }} />
+      <Handle type="source" position={Position.Bottom} style={{ borderColor: 'var(--color-node-automated)' }} />
     </div>
   );
 }

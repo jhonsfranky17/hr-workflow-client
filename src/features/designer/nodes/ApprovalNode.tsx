@@ -9,8 +9,8 @@ interface ApprovalNodeProps {
 
 export function ApprovalNode({ data, selected }: ApprovalNodeProps) {
   return (
-    <div className={`react-flow__node ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-approval)' }}>
-      <Handle type="target" position={Position.Top} className="react-flow__handle" style={{ borderColor: 'var(--color-node-approval)' }} />
+    <div className={`node-card ${selected ? 'selected' : ''}`} style={{ borderColor: 'var(--color-node-approval)' }}>
+      <Handle type="target" position={Position.Top} style={{ borderColor: 'var(--color-node-approval)' }} />
       <div className="flex-col">
         <div className="flex items-center gap-2 p-4" style={{ backgroundColor: 'var(--color-node-approval-bg)', borderBottom: '1px solid var(--color-border)' }}>
           <UserCheck size={20} color="var(--color-node-approval)" />
@@ -30,7 +30,7 @@ export function ApprovalNode({ data, selected }: ApprovalNodeProps) {
           )}
         </div>
       </div>
-      <Handle type="source" position={Position.Bottom} className="react-flow__handle" style={{ borderColor: 'var(--color-node-approval)' }} />
+      <Handle type="source" position={Position.Bottom} style={{ borderColor: 'var(--color-node-approval)' }} />
     </div>
   );
 }
